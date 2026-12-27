@@ -1,6 +1,6 @@
 # Rozśpiewany DrozDzik
 
-Aplikacja do nauki śpiewu na iPhone'a: https://falisty1612.github.io/spiew/
+Aplikacja do nauki śpiewu na iPhone'a: https://falisty1612.github.io/Rozspiewany_DrozDzik/
 
 Otwórz adres w Safari, wybierz Udostępnij, potem „Do ekranu początkowego”. Głos i postępy zostają w telefonie.
 
